@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+margin:0;
+font-family:sans-serif;
+}
+
+.start-container{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background: linear-gradient(to top, #fddb92 0%, #d1fdff 100%);
+color:white;
+text-align:center;
+}
+
+.weather-icon img{
+width:180px;
+margin-bottom:30px;
+animation:float 3s ease-in-out infinite;
+}
+
+.title{
+font-size:40px;
+font-weight:bold;
+}
+
+.title span{
+color:#f1c40f;
+}
+
+.start-btn{
+margin-top:30px;
+padding:12px 40px;
+border:none;
+border-radius:25px;
+background:#f1c40f;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.start-btn:hover{
+transform:scale(1.1);
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+body {
+    background: url('https://www.weathercompany.com/wp-content/uploads/2024/01/AdobeStock_359999296-sized.jpg'),#00000033 ;
+    font-family: cursive;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}   
+
+nav{
+    background-color: #8aa9e795;
+}
+
+.weather-card {
+    width: 350px;
+    background: #ffffff6a;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px #00000033;
+    transition: all 0.3s ease; 
+}
+
+#temp {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+#description {
+    text-transform: capitalize;
+}
+
+#searchBtn{
+    font-size: 20px;
+    color: #000;
+    border: 1px solid #000;
+}
+
+#city{
+    box-shadow: none;
+    border: 1px solid #000;
+}
